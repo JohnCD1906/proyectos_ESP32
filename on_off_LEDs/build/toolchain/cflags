@@ -1,0 +1,6 @@
+-Wno-frame-address
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=/home/johncd/proyectos_ESP32/on_off_LEDs/build/specs/picolibc.specs"

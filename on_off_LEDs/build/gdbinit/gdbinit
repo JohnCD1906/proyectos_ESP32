@@ -1,0 +1,2 @@
+source /home/johncd/proyectos_ESP32/on_off_LEDs/build/gdbinit/symbols
+source /home/johncd/proyectos_ESP32/on_off_LEDs/build/gdbinit/connect
